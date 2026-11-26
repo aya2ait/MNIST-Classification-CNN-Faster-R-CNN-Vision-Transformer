@@ -1,6 +1,5 @@
 # MNIST-Classification-CNN-Faster-R-CNN-Vision-Transformer
 Ce projet explore différentes architectures de classification d'images sur le jeu de données MNIST
-Voici une version épurée et professionnelle de votre README sans extraits de code :
 
 # MNIST Classification Benchmark
 
